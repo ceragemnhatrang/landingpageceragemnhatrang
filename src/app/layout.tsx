@@ -17,7 +17,6 @@ export const metadata: Metadata = {
     images: ["/images/2-giuong-ceragem.png"],
   },
   robots: { index: false, follow: false },
-  metadataBase: new URL(SITE.SITE_URL),
 };
 export default function Layout({ children }: { children: React.ReactNode }) {
   return <html lang="vi"><body>{children}</body></html>;
