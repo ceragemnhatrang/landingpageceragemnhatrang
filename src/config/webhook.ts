@@ -2,12 +2,9 @@ import "server-only";
 // Đổi tên, thêm, bớt, lồng trường tùy ý. Biến: customer_name, phone, interest, preferred_time,
 // source, landing_page_url, created_at, registration_code, utm_source, utm_medium, utm_campaign, referrer
 const DEFAULT_TEMPLATE = {
-  event: "new_customer_registration",
-  event_type: "ceragem_experience",
-  registration_code: "{{registration_code}}",
-  customer: { name: "{{customer_name}}", phone: "{{phone}}", interest: "{{interest}}", preferred_time: "{{preferred_time}}" },
-  source: { website: "Ceragem Nha Trang", landing_page: "{{landing_page_url}}", utm_source: "{{utm_source}}", utm_medium: "{{utm_medium}}", utm_campaign: "{{utm_campaign}}", referrer: "{{referrer}}" },
-  created_at: "{{created_at}}",
+  send_from_number: "84769992333",
+  send_to_number: "{{phone}}",
+  message: "Cảm ơn khách hàng {{customer_name}} vừa đăng ký trải nghiệm tại Ceragem."
 };
 const env = process.env;
 export const WEBHOOK = () => ({
